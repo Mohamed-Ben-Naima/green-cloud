@@ -1,0 +1,7 @@
+<section id="revue" class="sand">
+<p class="eyebrow">Ce que la vérification a changé</p>
+<h2>Bien dimensionnée, A coûte moins cher que B</h2>
+<img class="chart in" style="--i:1; height:560px; margin-top:24px;" src="/_blob/5ff2f3548f26fb26434fbc9e4f3366fd" alt="Cinq variantes. A : 621 € par mois et 48,4 kg par an. A optimisée : 334 € et 10,0 à 42,8 kg. A optimisée avec pratiques : 306 € et 9,7 à 42,5 kg. B : 371 € et 12,4 kg. B avec 5 pratiques : 297 € et 8,3 kg">
+<p class="lead in" style="--i:3; margin-top:18px; font-size:30px;">B sans pratiques coûte <b style="color:#16302B;">11 % de plus</b> qu’A optimisée. Côté carbone, tout dépend de la part de serveur imputée aux petites machines.</p>
+<aside>On a gardé l’architecture A en réduisant seulement les machines : deux t3.medium, une base db.t4g.medium, et le worker passé en tâches planifiées. La facture tombe à 334 euros, moins que B. Pour le carbone, une t3.medium a deux vCPU mais n’en garantit que 20 %. Si on lui impute 20 %, elle émet autant ou moins que B. Si on lui impute 100 %, elle émet trois fois plus. On montre donc une fourchette. B avec ses cinq pratiques reste en bas des deux tableaux.</aside>
+</section>

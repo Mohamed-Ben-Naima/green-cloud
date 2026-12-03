@@ -1,0 +1,473 @@
+{
+ "source": "AWS Price List API (offers/v1.0) + pages tarifaires EC2 - à la demande, USD, hors offre gratuite",
+ "extrait_le": "2026-11-19",
+ "regions": {
+  "eu-west-3": {
+   "libelle": "Paris",
+   "prix": {
+    "rds_m6i_large_maz": 0.396,
+    "rds_t4g_medium_maz": 0.145,
+    "rds_gp3_maz": 0.266,
+    "rds_backup": 0.1,
+    "aurora_acu": 0.14,
+    "aurora_storage": 0.11,
+    "aurora_backup": 0.022,
+    "ipv4": 0.005,
+    "aurora_io": 2.2e-07,
+    "fargate_arm_vcpu": 0.03888,
+    "fargate_arm_gb": 0.00424,
+    "lambda_arm_gbs": 1.33334e-05,
+    "lambda_arm_req": 2e-07,
+    "s3_std": 0.024,
+    "s3_glacier": 0.00405,
+    "s3_gir": 0.005,
+    "s3_put": 5.3e-06,
+    "s3_get": 4.2e-07,
+    "alb_h": 0.02646,
+    "alb_lcu": 0.0084,
+    "efs_std": 0.33,
+    "cw_ingest": 0.5985,
+    "cw_store": 0.0315,
+    "backup_efs": 0.055,
+    "backup_s3": 0.055,
+    "sqs": 4e-07,
+    "ses": 0.0001,
+    "ecr": 0.1,
+    "dt_out": 0.09,
+    "ebs_gp3": 0.0928,
+    "nat_h": 0.05,
+    "nat_gb": 0.05,
+    "ec2_m6i_large": 0.112,
+    "ec2_t3_medium": 0.0472,
+    "ec2_m7g_large": 0.0952
+   }
+  },
+  "eu-central-1": {
+   "libelle": "Francfort",
+   "prix": {
+    "rds_m6i_large_maz": 0.406,
+    "rds_t4g_medium_maz": 0.149,
+    "rds_gp3_maz": 0.274,
+    "rds_backup": 0.103,
+    "aurora_acu": 0.14,
+    "aurora_storage": 0.119,
+    "aurora_backup": 0.023,
+    "ipv4": 0.005,
+    "aurora_io": 2.2e-07,
+    "fargate_arm_vcpu": 0.03725,
+    "fargate_arm_gb": 0.00409,
+    "lambda_arm_gbs": 1.33334e-05,
+    "lambda_arm_req": 2e-07,
+    "s3_std": 0.0245,
+    "s3_glacier": 0.00405,
+    "s3_gir": 0.005,
+    "s3_put": 5.4e-06,
+    "s3_get": 4.3e-07,
+    "alb_h": 0.027,
+    "alb_lcu": 0.008,
+    "efs_std": 0.36,
+    "cw_ingest": 0.63,
+    "cw_store": 0.0324,
+    "backup_efs": 0.06,
+    "backup_s3": 0.06,
+    "sqs": 4e-07,
+    "ses": 0.0001,
+    "ecr": 0.1,
+    "dt_out": 0.09,
+    "ebs_gp3": 0.0952,
+    "nat_h": 0.052,
+    "nat_gb": 0.052,
+    "ec2_m6i_large": 0.115,
+    "ec2_t3_medium": 0.048,
+    "ec2_m7g_large": 0.0978
+   }
+  },
+  "eu-west-1": {
+   "libelle": "Irlande",
+   "prix": {
+    "rds_m6i_large_maz": 0.378,
+    "rds_t4g_medium_maz": 0.138,
+    "rds_gp3_maz": 0.254,
+    "rds_backup": 0.095,
+    "aurora_acu": 0.14,
+    "aurora_storage": 0.11,
+    "aurora_backup": 0.021,
+    "ipv4": 0.005,
+    "aurora_io": 2.2e-07,
+    "fargate_arm_vcpu": 0.03238,
+    "fargate_arm_gb": 0.00356,
+    "lambda_arm_gbs": 1.33334e-05,
+    "lambda_arm_req": 2e-07,
+    "s3_std": 0.023,
+    "s3_glacier": 0.0036,
+    "s3_gir": 0.004,
+    "s3_put": 5e-06,
+    "s3_get": 4e-07,
+    "alb_h": 0.0252,
+    "alb_lcu": 0.008,
+    "efs_std": 0.33,
+    "cw_ingest": 0.57,
+    "cw_store": 0.03,
+    "backup_efs": 0.05,
+    "backup_s3": 0.05,
+    "sqs": 4e-07,
+    "ses": 0.0001,
+    "ecr": 0.1,
+    "dt_out": 0.09,
+    "ebs_gp3": 0.088,
+    "nat_h": 0.048,
+    "nat_gb": 0.048,
+    "ec2_m6i_large": 0.107,
+    "ec2_t3_medium": 0.0456,
+    "ec2_m7g_large": 0.091
+   }
+  },
+  "eu-north-1": {
+   "libelle": "Stockholm",
+   "prix": {
+    "rds_m6i_large_maz": 0.36,
+    "rds_t4g_medium_maz": 0.13,
+    "rds_gp3_maz": 0.24,
+    "rds_backup": 0.09,
+    "aurora_acu": 0.14,
+    "aurora_storage": 0.11,
+    "aurora_backup": 0.02,
+    "ipv4": 0.005,
+    "aurora_io": 2.1e-07,
+    "fargate_arm_vcpu": 0.0356,
+    "fargate_arm_gb": 0.00392,
+    "lambda_arm_gbs": 1.33334e-05,
+    "lambda_arm_req": 2e-07,
+    "s3_std": 0.023,
+    "s3_glacier": 0.0036,
+    "s3_gir": 0.004,
+    "s3_put": 5e-06,
+    "s3_get": 4e-07,
+    "alb_h": 0.02394,
+    "alb_lcu": 0.0076,
+    "efs_std": 0.3,
+    "cw_ingest": 0.54,
+    "cw_store": 0.028,
+    "backup_efs": 0.05,
+    "backup_s3": 0.05,
+    "sqs": 4e-07,
+    "ses": 0.0001,
+    "ecr": 0.1,
+    "dt_out": 0.09,
+    "ebs_gp3": 0.0836,
+    "nat_h": 0.046,
+    "nat_gb": 0.046,
+    "ec2_m6i_large": 0.102,
+    "ec2_t3_medium": 0.0432,
+    "ec2_m7g_large": 0.0867
+   }
+  }
+ },
+ "global": {
+  "cf_out_eu": 0.085,
+  "cf_https": 1.2e-06,
+  "r53_zone": 0.5,
+  "r53_query": 4e-07
+ },
+ "meta": {
+  "rds_m6i_large_maz": {
+   "libelle": "RDS MySQL db.m6i.large Multi-AZ",
+   "unite": "h",
+   "sku": "AM7RPQBZAA7FMRHX",
+   "description": "$ 0.396 per RDS db.m6i.large Multi-AZ instance hour (or partial hour) running MySQL",
+   "service": "AmazonRDS",
+   "publication": "2026-11-17T22:55:03Z"
+  },
+  "rds_t4g_medium_maz": {
+   "libelle": "RDS MySQL db.t4g.medium Multi-AZ",
+   "unite": "h",
+   "sku": "2KYEKWNBGGXK2FEX",
+   "description": "$ 0.145 per RDS db.t4g.medium Multi-AZ instance hour (or partial hour) running MySQL",
+   "service": "AmazonRDS",
+   "publication": "2026-11-17T22:55:03Z"
+  },
+  "rds_gp3_maz": {
+   "libelle": "RDS gp3 Multi-AZ (MySQL)",
+   "unite": "Go-mois",
+   "sku": "YSYXUSWBW9GJQBT9",
+   "description": "$0.266 per GB-month of provisioned GP3 storage for Multi-AZ deployments running MySQL",
+   "service": "AmazonRDS",
+   "publication": "2026-11-17T22:55:03Z"
+  },
+  "rds_backup": {
+   "libelle": "RDS sauvegarde au-delà du gratuit",
+   "unite": "Go-mois",
+   "sku": "V7PJQT37Q4A8JHT3",
+   "description": "$0.100 per additional GB-month of backup storage exceeding free allocation",
+   "service": "AmazonRDS",
+   "publication": "2026-11-17T22:55:03Z"
+  },
+  "aurora_acu": {
+   "libelle": "Aurora MySQL Serverless v2",
+   "unite": "ACU-h",
+   "sku": "KRY55782ZDQ6T7VF",
+   "description": "USD 0.14 per Aurora Capacity Unit hour running Aurora MySQL Serverless v2",
+   "service": "AmazonRDS",
+   "publication": "2026-11-17T22:55:03Z"
+  },
+  "aurora_storage": {
+   "libelle": "Aurora stockage",
+   "unite": "Go-mois",
+   "sku": "JGPEPEK527H8MUDJ",
+   "description": "$0.11 per GB-month of consumed storage (Aurora MySQL)",
+   "service": "AmazonRDS",
+   "publication": "2026-11-17T22:55:03Z"
+  },
+  "aurora_backup": {
+   "libelle": "Aurora sauvegarde au-delà du gratuit",
+   "unite": "Go-mois",
+   "sku": "5EM5BVNN95CXD9Y5",
+   "description": "USD 0.022 per GB-month of backup storage exceeding free allocation for Aurora MySQL",
+   "service": "AmazonRDS",
+   "publication": "2026-11-17T22:55:03Z"
+  },
+  "ipv4": {
+   "libelle": "Adresse IPv4 publique",
+   "unite": "h",
+   "sku": "T7GTF6TYY473HUA4",
+   "description": "$0.005 per In-use public IPv4 address per hour",
+   "service": "AmazonVPC",
+   "publication": "2026-11-17T01:14:03Z"
+  },
+  "aurora_io": {
+   "libelle": "Aurora E/S",
+   "unite": "requête E/S",
+   "sku": "YGW78HKSZDQRHHBE",
+   "description": "$0.22 per 1 million I/O requests (Aurora MySQL)",
+   "service": "AmazonRDS",
+   "publication": "2026-11-17T22:55:03Z"
+  },
+  "fargate_arm_vcpu": {
+   "libelle": "Fargate ARM vCPU",
+   "unite": "vCPU-h",
+   "sku": "T4J6BSJ4GADGP8QQ",
+   "description": "AWS Fargate - ARM - vCPU - EU (Paris)",
+   "service": "AmazonECS",
+   "publication": "2026-11-11T23:46:23Z"
+  },
+  "fargate_arm_gb": {
+   "libelle": "Fargate ARM mémoire",
+   "unite": "Go-h",
+   "sku": "5G8CZC4NQYPBQDVP",
+   "description": "AWS Fargate - ARM - Memory - EU (Paris)",
+   "service": "AmazonECS",
+   "publication": "2026-11-11T23:46:23Z"
+  },
+  "lambda_arm_gbs": {
+   "libelle": "Lambda arm64 calcul",
+   "unite": "Go-s",
+   "sku": "RUA4GEMXYRH9896Q",
+   "description": "AWS Lambda - Total Compute for ARM - EU (Paris)-Tier-1",
+   "service": "AWSLambda",
+   "publication": "2026-11-18T17:30:43Z"
+  },
+  "lambda_arm_req": {
+   "libelle": "Lambda arm64 requêtes",
+   "unite": "requête",
+   "sku": "BVPQ9WHBE3SM65K7",
+   "description": "AWS Lambda - Total Requests for ARM - EU (Paris)",
+   "service": "AWSLambda",
+   "publication": "2026-11-18T17:30:43Z"
+  },
+  "s3_std": {
+   "libelle": "S3 Standard",
+   "unite": "Go-mois",
+   "sku": "4PMVMK58J94ER67S",
+   "description": "$0.024 per GB - first 50 TB / month of storage used",
+   "service": "AmazonS3",
+   "publication": "2026-11-18T16:18:49Z"
+  },
+  "s3_glacier": {
+   "libelle": "S3 Glacier Flexible Retrieval",
+   "unite": "Go-mois",
+   "sku": "7K7D2G7W43FPBPT9",
+   "description": "$0.00405 per GB / month of storage used - Amazon Glacier",
+   "service": "AmazonS3",
+   "publication": "2026-11-18T16:18:49Z"
+  },
+  "s3_gir": {
+   "libelle": "S3 Glacier Instant Retrieval",
+   "unite": "Go-mois",
+   "sku": "P5ZTFUFPCZVGEJU5",
+   "description": "$0.005 per GB-Month of storage used in Glacier Instant Retrieval",
+   "service": "AmazonS3",
+   "publication": "2026-11-18T16:18:49Z"
+  },
+  "s3_put": {
+   "libelle": "S3 PUT/COPY/POST/LIST",
+   "unite": "requête",
+   "sku": "JSTCNSNFYXFKBECA",
+   "description": "$0.0053 per 1,000 PUT, COPY, POST, or LIST requests",
+   "service": "AmazonS3",
+   "publication": "2026-11-18T16:18:49Z"
+  },
+  "s3_get": {
+   "libelle": "S3 GET et autres",
+   "unite": "requête",
+   "sku": "9PAT6GAN57PYFYDZ",
+   "description": "$0.0042 per 10,000 GET and all other requests",
+   "service": "AmazonS3",
+   "publication": "2026-11-18T16:18:49Z"
+  },
+  "alb_h": {
+   "libelle": "ALB heure",
+   "unite": "h",
+   "sku": "2PT9JZDFM8N5VDQH",
+   "description": "$0.02646 per Application LoadBalancer-hour (or partial hour)",
+   "service": "AWSELB",
+   "publication": "2026-11-19T00:51:41Z"
+  },
+  "alb_lcu": {
+   "libelle": "ALB LCU",
+   "unite": "LCU-h",
+   "sku": "JH5FTJEK7ZMXT8YG",
+   "description": "$0.0084 per used Application load balancer capacity unit-hour (or partial hour)",
+   "service": "AWSELB",
+   "publication": "2026-11-19T00:51:41Z"
+  },
+  "efs_std": {
+   "libelle": "EFS Standard",
+   "unite": "Go-mois",
+   "sku": "ZKMCWHF772GJA2M9",
+   "description": "USD $0.33 per GB-Mo for Standard storage (EUW3)",
+   "service": "AmazonEFS",
+   "publication": "2026-11-04T21:34:51Z"
+  },
+  "cw_ingest": {
+   "libelle": "CloudWatch Logs ingestion",
+   "unite": "Go",
+   "sku": "BN4XSGJA9MMZKCP7",
+   "description": "$0.5985 per GB custom log data ingested in Standard log class - EU (Paris)",
+   "service": "AmazonCloudWatch",
+   "publication": "2026-11-16T19:46:20Z"
+  },
+  "cw_store": {
+   "libelle": "CloudWatch Logs stockage",
+   "unite": "Go-mois",
+   "sku": "ZCM3MJRQPU2BK43T",
+   "description": "$0.0315 per GB-mo of log storage - EU (Paris)",
+   "service": "AmazonCloudWatch",
+   "publication": "2026-11-16T19:46:20Z"
+  },
+  "backup_efs": {
+   "libelle": "AWS Backup EFS (chaud)",
+   "unite": "Go-mois",
+   "sku": "S2Y5D9QKAUNBMPSG",
+   "description": "$0.055 per GB-month for warm backup storage for EFS",
+   "service": "AWSBackup",
+   "publication": "2026-11-16T18:42:23Z"
+  },
+  "backup_s3": {
+   "libelle": "AWS Backup S3 (chaud)",
+   "unite": "Go-mois",
+   "sku": "X5QSZUE8KN7H38VZ",
+   "description": "$0.055 per GB-month for warm backup storage for S3",
+   "service": "AWSBackup",
+   "publication": "2026-11-16T18:42:23Z"
+  },
+  "sqs": {
+   "libelle": "SQS standard",
+   "unite": "requête",
+   "sku": "HSP76GSZN55FQXBC",
+   "description": "$0.40 per million Amazon SQS standard requests in Tier1 in EU (Paris)",
+   "service": "AWSQueueService",
+   "publication": "2026-11-11T15:35:51Z"
+  },
+  "ses": {
+   "libelle": "SES e-mail sortant",
+   "unite": "e-mail",
+   "sku": "XWJA3XZH3PSSCMDR",
+   "description": "USD0.0001 per Count for Recipients:Send in EU (Paris)",
+   "service": "AmazonSES",
+   "publication": "2026-11-04T17:41:09Z"
+  },
+  "ecr": {
+   "libelle": "ECR stockage",
+   "unite": "Go-mois",
+   "sku": "TUZFZPEXJNDK38FJ",
+   "description": "$0.10 per GB-month of data storage",
+   "service": "AmazonECR",
+   "publication": "2026-11-13T16:39:47Z"
+  },
+  "dt_out": {
+   "libelle": "Transfert sortant vers Internet",
+   "unite": "Go",
+   "sku": "67T8V33BFQ7AUKD8",
+   "description": "$0.090 per GB - first 10 TB / month data transfer out beyond the global free tier",
+   "service": "AWSDataTransfer",
+   "publication": "2026-11-17T18:40:39Z"
+  },
+  "ebs_gp3": {
+   "libelle": "EBS gp3",
+   "unite": "Go-mois",
+   "sku": "XCKADFE99D2BK5V6",
+   "description": "$0.0928 per GB-month of General Purpose (gp3) provisioned storage - EU (Paris)",
+   "service": "AmazonEC2"
+  },
+  "nat_h": {
+   "libelle": "NAT Gateway heure",
+   "unite": "h",
+   "sku": "XZT57E2HU6XVM9V7",
+   "description": "$0.05 per NAT Gateway Hour",
+   "service": "AmazonEC2"
+  },
+  "nat_gb": {
+   "libelle": "NAT Gateway données traitées",
+   "unite": "Go",
+   "sku": "QBM2FSFWP6GWWHMU",
+   "description": "$0.05 per GB Data Processed by NAT Gateways",
+   "service": "AmazonEC2"
+  },
+  "ec2_m6i_large": {
+   "libelle": "EC2 m6i.large (x86, 2 vCPU, 8 Gio)",
+   "unite": "h",
+   "sku": "ZSV6H9225MC9C8F4.JRTCKXETXF.6YS6EN2CT7",
+   "service": "AmazonEC2 (page tarifaire)"
+  },
+  "ec2_t3_medium": {
+   "libelle": "EC2 t3.medium (x86, 2 vCPU, 4 Gio)",
+   "unite": "h",
+   "sku": "89YAB55PARJAUR5B.JRTCKXETXF.6YS6EN2CT7",
+   "service": "AmazonEC2 (page tarifaire)"
+  },
+  "ec2_m7g_large": {
+   "libelle": "EC2 m7g.large (Graviton3, 2 vCPU, 8 Gio)",
+   "unite": "h",
+   "sku": "N7FRA7GRHCZNC5XY.JRTCKXETXF.6YS6EN2CT7",
+   "service": "AmazonEC2 (page tarifaire)"
+  },
+  "cf_out_eu": {
+   "libelle": "CloudFront sortie Europe",
+   "unite": "Go",
+   "sku": "VU3485RNDU6HBQF6",
+   "description": "$0.085 per GB - first 10 TB / month data transfer out",
+   "publication": "2026-10-19T15:05:00Z"
+  },
+  "cf_https": {
+   "libelle": "CloudFront requêtes HTTPS",
+   "unite": "requête",
+   "sku": "YA5QZD7XG45UGHCH",
+   "description": "$0.0120 per 10,000 HTTPS Requests",
+   "publication": "2026-10-19T15:05:00Z"
+  },
+  "r53_zone": {
+   "libelle": "Route 53 zone hébergée",
+   "unite": "zone-mois",
+   "sku": "KVPGEJE88UW8S779",
+   "description": "$0.50 per Hosted Zone for the first 25 Hosted Zones",
+   "publication": "2026-11-18T19:15:48Z"
+  },
+  "r53_query": {
+   "libelle": "Route 53 requêtes standard",
+   "unite": "requête",
+   "sku": "JHRA6QBEDT9FZVT5",
+   "description": "$0.40 per 1,000,000 queries for the first 1 Billion queries",
+   "publication": "2026-11-18T19:15:48Z"
+  }
+ }
+}

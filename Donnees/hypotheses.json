@@ -1,0 +1,338 @@
+{
+  "hypotheses": [
+    {
+      "id": "H01",
+      "categorie": "Activité",
+      "libelle": "Sessions par mois (mois moyen)",
+      "valeur": 120000,
+      "unite": "sessions/mois",
+      "justification": "PME e-commerce de niche : 4 000 visites/jour en moyenne (ordre de grandeur Similarweb pour une boutique spécialisée)."
+    },
+    {
+      "id": "H02",
+      "categorie": "Activité",
+      "libelle": "Pages vues par session",
+      "valeur": 6,
+      "unite": "pages/session",
+      "justification": "Parcours type : accueil → catégorie → 2 fiches produit → panier → compte/checkout."
+    },
+    {
+      "id": "H03",
+      "categorie": "Activité",
+      "libelle": "Requêtes dynamiques par page vue",
+      "valeur": 3,
+      "unite": "req/page",
+      "justification": "1 rendu HTML + 2 appels AJAX (panier, recherche, stock)."
+    },
+    {
+      "id": "H04",
+      "categorie": "Activité",
+      "libelle": "Requêtes back-office par mois",
+      "valeur": 60000,
+      "unite": "req/mois",
+      "justification": "6 employés, jours ouvrés 8 h–18 h (commandes, catalogue, stocks)."
+    },
+    {
+      "id": "H05",
+      "categorie": "Activité",
+      "libelle": "Objets statiques par page vue",
+      "valeur": 30,
+      "unite": "objets/page",
+      "justification": "Images produit, CSS, JS, polices."
+    },
+    {
+      "id": "H06",
+      "categorie": "Activité",
+      "libelle": "Part des objets servis par le cache navigateur",
+      "valeur": 0.6,
+      "unite": "ratio",
+      "justification": "Visiteurs récurrents et en-têtes Cache-Control standards."
+    },
+    {
+      "id": "H07",
+      "categorie": "Activité",
+      "libelle": "Poids moyen transféré par page vue",
+      "valeur": 1.0,
+      "unite": "Mo/page",
+      "justification": "Après cache navigateur ; identique pour A et B (l'optimisation d'images est traitée comme bonne pratique GreenOps en S2)."
+    },
+    {
+      "id": "H08",
+      "categorie": "Activité",
+      "libelle": "Taux de conversion",
+      "valeur": 0.02,
+      "unite": "ratio",
+      "justification": "Moyenne e-commerce européenne (1,5 à 3 %)."
+    },
+    {
+      "id": "H09",
+      "categorie": "Activité",
+      "libelle": "Panier moyen",
+      "valeur": 48,
+      "unite": "€",
+      "justification": "Huile d'olive, épices, céramique : 2 à 3 articles par commande."
+    },
+    {
+      "id": "H10",
+      "categorie": "Activité",
+      "libelle": "Comptes clients",
+      "valeur": 35000,
+      "unite": "comptes",
+      "justification": "Base clients cumulée sur 4 ans."
+    },
+    {
+      "id": "H11",
+      "categorie": "Activité",
+      "libelle": "Inscriptions par mois",
+      "valeur": 1500,
+      "unite": "comptes/mois",
+      "justification": "Acquisition organique et réseaux sociaux."
+    },
+    {
+      "id": "H12",
+      "categorie": "Activité",
+      "libelle": "E-mails transactionnels par commande",
+      "valeur": 4,
+      "unite": "e-mails",
+      "justification": "Confirmation, paiement, expédition, avis."
+    },
+    {
+      "id": "D01",
+      "categorie": "Données",
+      "libelle": "Produits au catalogue",
+      "valeur": 2500,
+      "unite": "produits",
+      "justification": "Catalogue d'une épicerie fine + artisanat."
+    },
+    {
+      "id": "D02",
+      "categorie": "Données",
+      "libelle": "Images par produit",
+      "valeur": 5,
+      "unite": "images",
+      "justification": "Photos produit."
+    },
+    {
+      "id": "D03",
+      "categorie": "Données",
+      "libelle": "Poids moyen d'une image originale",
+      "valeur": 1.5,
+      "unite": "Mo",
+      "justification": "Photo JPEG haute définition."
+    },
+    {
+      "id": "D04",
+      "categorie": "Données",
+      "libelle": "Surcoût des déclinaisons (miniatures, formats)",
+      "valeur": 0.25,
+      "unite": "ratio",
+      "justification": "4 tailles dérivées."
+    },
+    {
+      "id": "D05",
+      "categorie": "Données",
+      "libelle": "Taille de la base de données",
+      "valeur": 12,
+      "unite": "Go",
+      "justification": "Catalogue, clients, 4 ans de commandes."
+    },
+    {
+      "id": "D06",
+      "categorie": "Données",
+      "libelle": "Croissance de la base",
+      "valeur": 0.4,
+      "unite": "Go/mois",
+      "justification": "Nouvelles commandes et journaux applicatifs."
+    },
+    {
+      "id": "D07",
+      "categorie": "Données",
+      "libelle": "Journaux (logs) produits",
+      "valeur": 15,
+      "unite": "Go/mois",
+      "justification": "Accès web, application, base."
+    },
+    {
+      "id": "D08",
+      "categorie": "Données",
+      "libelle": "Rétention des journaux",
+      "valeur": 90,
+      "unite": "jours",
+      "justification": "Exigence de traçabilité (incidents, fraude)."
+    },
+    {
+      "id": "D09",
+      "categorie": "Données",
+      "libelle": "Rétention des sauvegardes",
+      "valeur": 30,
+      "unite": "jours",
+      "justification": "Sauvegarde quotidienne + restauration à un instant donné."
+    },
+    {
+      "id": "D10",
+      "categorie": "Données",
+      "libelle": "Nouvelles images par mois",
+      "valeur": 750,
+      "unite": "images/mois",
+      "justification": "150 nouveaux produits × 5 images."
+    },
+    {
+      "id": "T01",
+      "categorie": "Traitements",
+      "libelle": "Batch nocturne (exports, rapports, sitemap, réindexation)",
+      "valeur": 30,
+      "unite": "min/jour",
+      "justification": "Lancé à 02:00 ; flux Google Shopping/Meta, rapports de ventes."
+    },
+    {
+      "id": "S01",
+      "categorie": "Service",
+      "libelle": "Disponibilité cible",
+      "valeur": 0.999,
+      "unite": "ratio",
+      "justification": "≈ 43 min d'indisponibilité/mois tolérées."
+    },
+    {
+      "id": "S02",
+      "categorie": "Service",
+      "libelle": "Zones de disponibilité",
+      "valeur": 2,
+      "unite": "AZ",
+      "justification": "Haute disponibilité : une panne d'AZ ne coupe pas le site."
+    },
+    {
+      "id": "S03",
+      "categorie": "Service",
+      "libelle": "Temps de réponse cible (p95, pages dynamiques)",
+      "valeur": 500,
+      "unite": "ms",
+      "justification": "Seuil d'abandon e-commerce."
+    },
+    {
+      "id": "S04",
+      "categorie": "Service",
+      "libelle": "RPO / RTO",
+      "valeur": "5 min / 1 h",
+      "unite": "",
+      "justification": "Restauration à un instant donné de la base, redéploiement automatisé."
+    },
+    {
+      "id": "S05",
+      "categorie": "Service",
+      "libelle": "Région AWS",
+      "valeur": "eu-west-3 (Paris)",
+      "unite": "",
+      "justification": "Clients à 55 % en Europe, latence Tunis–Paris ≈ 30 ms, RGPD ; identique pour A et B."
+    },
+    {
+      "id": "S06",
+      "categorie": "Service",
+      "libelle": "Horizon d'étude",
+      "valeur": 12,
+      "unite": "mois",
+      "justification": "Année de référence 2027."
+    },
+    {
+      "id": "S07",
+      "categorie": "Service",
+      "libelle": "Modèle de prix (cas de base)",
+      "valeur": "À la demande",
+      "unite": "",
+      "justification": "Sans Savings Plans ni instances réservées (étudiés en sensibilité en S2)."
+    },
+    {
+      "id": "P01",
+      "categorie": "Pic",
+      "libelle": "Coefficient de l'heure de pointe (21 h)",
+      "valeur": 2.17,
+      "unite": "×",
+      "justification": "Calculé depuis le profil horaire normalisé."
+    },
+    {
+      "id": "P02",
+      "categorie": "Pic",
+      "libelle": "Multiplicateur jour de Black Friday vs jour moyen de novembre",
+      "valeur": 3,
+      "unite": "×",
+      "justification": "Retour d'expérience e-commerce : ×2 à ×4."
+    },
+    {
+      "id": "P03",
+      "categorie": "Pic",
+      "libelle": "Marge de sécurité de dimensionnement",
+      "valeur": 2,
+      "unite": "×",
+      "justification": "Absorbe une campagne virale ou une erreur d'estimation."
+    }
+  ],
+  "derive": {
+    "pages_mois": 720000,
+    "req_dyn_front_mois": 2160000,
+    "req_dyn_mois": 2220000,
+    "req_static_mois": 8640000,
+    "transfert_go_mois": 720.0,
+    "commandes_mois": 2400,
+    "ca_mois_eur": 115200,
+    "emails_mois": 11100,
+    "medias_go": 23.4375,
+    "logs_stock_go": 45.0,
+    "sessions_an": 1440000,
+    "commandes_an": 28800,
+    "req_s_moy": 0.8447488584474886,
+    "req_s_pointe_jour_moyen": 1.8355036924291113,
+    "req_s_pic_black_friday": 7.984441062066634,
+    "req_s_cible": 15.968882124133268,
+    "req_s_cible_arrondie": 20,
+    "ratio_pic_moyenne": 9.451851851851853,
+    "sessions_pic_heure": 1553.7290715372908,
+    "static_req_s_pic": 31.074581430745816
+  },
+  "profil_horaire": [
+    0.888888888888889,
+    0.54320987654321,
+    0.34567901234567894,
+    0.19753086419753088,
+    0.14814814814814814,
+    0.19753086419753088,
+    0.34567901234567894,
+    0.5925925925925926,
+    0.8395061728395061,
+    0.9876543209876543,
+    1.08641975308642,
+    1.1358024691358024,
+    1.2345679012345678,
+    1.1851851851851851,
+    1.0370370370370372,
+    0.9876543209876543,
+    0.9876543209876543,
+    1.08641975308642,
+    1.2839506172839508,
+    1.580246913580247,
+    1.9753086419753085,
+    2.17283950617284,
+    1.8765432098765429,
+    1.2839506172839508
+  ],
+  "saison": {
+    "Janv.": 0.95,
+    "Févr.": 1.05,
+    "Mars": 1.15,
+    "Avr.": 0.85,
+    "Mai": 0.95,
+    "Juin": 0.8,
+    "Juil.": 0.7,
+    "Août": 0.7,
+    "Sept.": 0.85,
+    "Oct.": 1.0,
+    "Nov.": 1.45,
+    "Déc.": 1.55
+  },
+  "evenements": {
+    "Janv.": "Soldes",
+    "Févr.": "Début du Ramadan",
+    "Mars": "Ramadan / Aïd el-Fitr",
+    "Mai": "Aïd el-Kébir",
+    "Nov.": "Huile nouvelle + Black Friday",
+    "Déc.": "Fêtes de fin d'année"
+  }
+}

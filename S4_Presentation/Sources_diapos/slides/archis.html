@@ -1,0 +1,17 @@
+<section id="archis">
+<p class="eyebrow">Deux architectures, même squelette</p>
+<h2>A garde la capacité allumée, B l'allume quand le trafic arrive</h2>
+<div class="row" style="margin-top:40px;">
+<div class="grow in" style="--i:0;">
+<p class="pill pill-a">A · IaaS « lift &amp; shift »</p>
+<img src="/_blob/81c9a6462adaac98a018bbe252c3807a" alt="Schéma de l'architecture A : répartiteur de charge, 2 VM EC2 x86 24/7, worker 24/7, base RDS MySQL Multi-AZ avec standby, EFS, NAT" style="width:808px; height:440px; object-fit:contain; background:#FFFFFF; border:2px solid #DCE3DF; border-radius:18px; margin-top:18px;">
+<p style="font-size:26px; color:#4A5D57; margin-top:14px;">2 VM x86 24/7 · worker 24/7 · base Multi-AZ avec standby passif · pas de CDN</p>
+</div>
+<div class="grow in" style="--i:1;">
+<p class="pill pill-b">B · cloud-native sobre</p>
+<img src="/_blob/0dd7dd9f8b81ba172b2db4ad0b78b093" alt="Schéma de l'architecture B : CloudFront et S3, tâches Fargate ARM de 2 à 8, Aurora Serverless v2, fonctions Lambda, archivage des journaux" style="width:808px; height:440px; object-fit:contain; background:#FFFFFF; border:2px solid #DCE3DF; border-radius:18px; margin-top:18px;">
+<p style="font-size:26px; color:#4A5D57; margin-top:14px;">CDN · conteneurs ARM 2 → 8 · base qui suit la charge · fonctions à la demande</p>
+</div>
+</div>
+<aside>Les deux schémas partagent le même squelette : même région, deux zones de disponibilité, mêmes sous-réseaux. A reproduit un hébergement classique : des machines virtuelles allumées 24 heures sur 24, un serveur de tâches qui travaille 30 minutes par jour, une base avec une copie de secours passive. B ajoute un CDN pour les images, des conteneurs ARM qui passent de 2 à 8, une base Aurora Serverless qui suit la charge et des fonctions Lambda pour les tâches ponctuelles. Les deux peuvent tenir 30 requêtes par seconde. Le schéma B mentionne WebP : ce gain est compté dans les pratiques, pas dans la comparaison de base.</aside>
+</section>
